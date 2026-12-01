@@ -55,3 +55,27 @@ APK inspection does not prove that an application is safe or authentic.
 Verify signing certificates against trusted references when provenance matters.
 
 The original repository files are maintained separately.
+
+## What This Toolkit Does
+
+This toolkit provides a set of read-only Android APK inspection and
+development diagnostics tools designed to work on Debian 13 ARM64.
+
+It provides an alternative to relying on outdated, architecture-specific
+binaries bundled with the original project.
+
+### 1. Environment Diagnostics
+
+File: `modernized/core/diagnostics/environment_check.py`
+
+Checks your development environment, including:
+
+- Debian version and system architecture.
+- Python and Java versions.
+- Availability of Android development tools.
+- Tool versions and basic execution status.
+
+Run:
+
+```bash
+python3 modernized/core/diagnostics/environment_check.py
